@@ -1,0 +1,259 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pembayaran — SmartPark</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="90a9826d83301ae2===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'slot-available': '#15803D',
+        'on-slot-available': '#FFFFFF',
+        'slot-available-bg': '#DCFCE7',
+        'on-slot-available-bg': '#14532D',
+        'slot-occupied': '#B91C1C',
+        'on-slot-occupied': '#FFFFFF',
+        'slot-occupied-bg': '#FEE2E2',
+        'on-slot-occupied-bg': '#7F1D1D',
+        'slot-reserved': '#B45309',
+        'on-slot-reserved': '#FFFFFF',
+        'slot-reserved-bg': '#FEF3C7',
+        'on-slot-reserved-bg': '#78350F',
+        'slot-offline': '#475569',
+        'on-slot-offline': '#FFFFFF',
+        'slot-offline-bg': '#F1F5F9',
+        'on-slot-offline-bg': '#334155',
+        'light-primary': '#00543D',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0D6E52',
+        'light-on-primary-container': '#99EDCA',
+        'light-secondary': '#855300',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FEA619',
+        'light-on-secondary-container': '#472A00',
+        'light-tertiary': '#79332E',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#964A44',
+        'light-on-tertiary-container': '#FFD1CD',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7FAF6',
+        'light-on-background': '#181D1A',
+        'light-surface': '#F7FAF6',
+        'light-surface-dim': '#D7DBD7',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F5F0',
+        'light-surface-container': '#EBEFEA',
+        'light-surface-container-high': '#E5E9E5',
+        'light-surface-container-highest': '#E0E3DF',
+        'light-on-surface': '#181D1A',
+        'light-surface-variant': '#DAE5DE',
+        'light-on-surface-variant': '#3F4944',
+        'light-outline': '#6F7A73',
+        'light-outline-variant': '#BEC9C2',
+        'light-inverse-surface': '#2D312F',
+        'light-inverse-on-surface': '#EEF2ED',
+        'light-inverse-primary': '#83D7B5',
+        'dark-primary': '#83D7B5',
+        'dark-on-primary': '#003828',
+        'dark-primary-container': '#0D6E52',
+        'dark-on-primary-container': '#99EDCA',
+        'dark-secondary': '#FFB95F',
+        'dark-on-secondary': '#472A00',
+        'dark-secondary-container': '#EE9800',
+        'dark-on-secondary-container': '#2A1700',
+        'dark-tertiary': '#FFB3AC',
+        'dark-on-tertiary': '#591B18',
+        'dark-tertiary-container': '#964A44',
+        'dark-on-tertiary-container': '#FFD1CD',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101412',
+        'dark-on-background': '#E0E3DF',
+        'dark-surface': '#101412',
+        'dark-surface-dim': '#101412',
+        'dark-surface-bright': '#363A37',
+        'dark-surface-container-lowest': '#0B0F0D',
+        'dark-surface-container-low': '#181D1A',
+        'dark-surface-container': '#1C211E',
+        'dark-surface-container-high': '#262B28',
+        'dark-surface-container-highest': '#313633',
+        'dark-on-surface': '#E0E3DF',
+        'dark-surface-variant': '#3F4944',
+        'dark-on-surface-variant': '#BEC9C2',
+        'dark-outline': '#88938D',
+        'dark-outline-variant': '#3F4944',
+        'dark-inverse-surface': '#E0E3DF',
+        'dark-inverse-on-surface': '#2D312F',
+        'dark-inverse-primary': '#076C50',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Outfit"', 'sans-serif'],
+        'headline': ['"Outfit"', 'sans-serif'],
+        'body': ['"Hanken Grotesk"', 'sans-serif'],
+        'label': ['"Hanken Grotesk"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-lg': ['18px', { lineHeight: '22px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'mono-sm': ['13px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col bg-light-surface">
+    <!-- Contextual Task Flow Header -->
+    <header class="sticky top-0 z-20 bg-light-primary text-light-on-primary px-page-margin py-3 flex items-center gap-3">
+      <button type="button" aria-label="Kembali ke Tiket Aktif" class="w-11 h-11 rounded flex items-center justify-center hover:bg-light-primary-container transition-colors">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">arrow_back</span>
+      </button>
+      <div class="flex flex-col">
+        <h1 class="font-headline text-headline-sm text-light-on-primary" data-design-text-token="headline-sm">Pembayaran</h1>
+        <span class="font-body text-label-sm text-light-on-primary-container" data-design-text-token="label-sm">Gedung Parkir Sentra</span>
+      </div>
+    </header>
+
+    <main class="flex-1 px-page-margin py-5 flex flex-col justify-between gap-gutter-lg">
+      <div class="flex flex-col gap-gutter-lg">
+        <!-- Total Parking Fee Hero -->
+        <section class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-5 text-center flex flex-col items-center gap-1 shadow-sm">
+          <span class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Total biaya parkir</span>
+          <span class="font-headline text-display-lg-mobile text-light-primary tabular-nums" data-design-text-token="display-lg-mobile">Rp10.000</span>
+          <span class="font-mono text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">Slot A2 · Lantai 1 · B 1234 XYZ</span>
+        </section>
+
+        <!-- Session Breakdown -->
+        <section class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-lg flex flex-col gap-2.5">
+          <div class="flex items-center justify-between">
+            <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Waktu masuk</span>
+            <span class="font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">09.50 WIB</span>
+          </div>
+          <div class="flex items-center justify-between">
+            <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Waktu keluar</span>
+            <span class="font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">11.45 WIB</span>
+          </div>
+          <div class="border-t border-light-outline-variant pt-2.5 flex items-center justify-between">
+            <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Durasi (dibulatkan)</span>
+            <span class="font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">2 jam × Rp5.000</span>
+          </div>
+        </section>
+
+        <!-- Payment Methods -->
+        <section class="flex flex-col gap-gutter-md">
+          <h2 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Metode pembayaran</h2>
+
+          <div class="flex flex-col gap-2.5" role="radiogroup" aria-label="Pilih metode pembayaran">
+            <!-- Selected QRIS -->
+            <div role="radio" aria-checked="true" tabindex="0" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="rounded-md bg-light-surface-container-lowest border-2 border-light-primary p-4 flex items-center justify-between gap-3 cursor-pointer">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded bg-light-surface-variant text-light-primary flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[22px]" aria-hidden="true">qr_code_scanner</span>
+                </div>
+                <div class="flex flex-col">
+                  <span class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">QRIS</span>
+                  <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Instan, bebas antre di pos keluar</span>
+                </div>
+              </div>
+              <span class="material-symbols-outlined text-light-primary text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">radio_button_checked</span>
+            </div>
+
+            <!-- Dompet Digital -->
+            <div role="radio" aria-checked="false" tabindex="0" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-4 flex items-center justify-between gap-3 cursor-pointer hover:border-light-primary">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded bg-light-surface-container-low text-light-on-surface-variant flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[22px]" aria-hidden="true">account_balance_wallet</span>
+                </div>
+                <div class="flex flex-col">
+                  <span class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Dompet digital</span>
+                  <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">GoPay, OVO, DANA, ShopeePay</span>
+                </div>
+              </div>
+              <span class="material-symbols-outlined text-light-on-surface-variant text-[22px]" aria-hidden="true">radio_button_unchecked</span>
+            </div>
+
+            <!-- Tunai di pos keluar -->
+            <div role="radio" aria-checked="false" tabindex="0" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-4 flex items-center justify-between gap-3 cursor-pointer hover:border-light-primary">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded bg-light-surface-container-low text-light-on-surface-variant flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[22px]" aria-hidden="true">payments</span>
+                </div>
+                <div class="flex flex-col">
+                  <span class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Tunai di pos keluar</span>
+                  <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Bayar langsung ke petugas gerbang</span>
+                </div>
+              </div>
+              <span class="material-symbols-outlined text-light-on-surface-variant text-[22px]" aria-hidden="true">radio_button_unchecked</span>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- Primary Pay Button -->
+      <div class="pt-2">
+        <!-- COMPONENT: button-primary -->
+        <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full inline-flex items-center justify-center gap-2 min-h-[48px] px-6 py-3 rounded bg-light-primary text-light-on-primary font-body text-label-lg hover:bg-light-primary-container active:scale-[0.98] transition-transform duration-state-change ease-state-change">
+          <span data-design-text-token="label-lg">Bayar sekarang</span>
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">lock</span>
+        </button>
+      </div>
+    </main>
+  </div>
+
+
+</body></html>

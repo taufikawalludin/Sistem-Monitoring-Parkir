@@ -1,0 +1,281 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tiket Aktif — SmartPark</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="90a9826d83301ae2===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'slot-available': '#15803D',
+        'on-slot-available': '#FFFFFF',
+        'slot-available-bg': '#DCFCE7',
+        'on-slot-available-bg': '#14532D',
+        'slot-occupied': '#B91C1C',
+        'on-slot-occupied': '#FFFFFF',
+        'slot-occupied-bg': '#FEE2E2',
+        'on-slot-occupied-bg': '#7F1D1D',
+        'slot-reserved': '#B45309',
+        'on-slot-reserved': '#FFFFFF',
+        'slot-reserved-bg': '#FEF3C7',
+        'on-slot-reserved-bg': '#78350F',
+        'slot-offline': '#475569',
+        'on-slot-offline': '#FFFFFF',
+        'slot-offline-bg': '#F1F5F9',
+        'on-slot-offline-bg': '#334155',
+        'light-primary': '#00543D',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0D6E52',
+        'light-on-primary-container': '#99EDCA',
+        'light-secondary': '#855300',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FEA619',
+        'light-on-secondary-container': '#472A00',
+        'light-tertiary': '#79332E',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#964A44',
+        'light-on-tertiary-container': '#FFD1CD',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7FAF6',
+        'light-on-background': '#181D1A',
+        'light-surface': '#F7FAF6',
+        'light-surface-dim': '#D7DBD7',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F5F0',
+        'light-surface-container': '#EBEFEA',
+        'light-surface-container-high': '#E5E9E5',
+        'light-surface-container-highest': '#E0E3DF',
+        'light-on-surface': '#181D1A',
+        'light-surface-variant': '#DAE5DE',
+        'light-on-surface-variant': '#3F4944',
+        'light-outline': '#6F7A73',
+        'light-outline-variant': '#BEC9C2',
+        'light-inverse-surface': '#2D312F',
+        'light-inverse-on-surface': '#EEF2ED',
+        'light-inverse-primary': '#83D7B5',
+        'dark-primary': '#83D7B5',
+        'dark-on-primary': '#003828',
+        'dark-primary-container': '#0D6E52',
+        'dark-on-primary-container': '#99EDCA',
+        'dark-secondary': '#FFB95F',
+        'dark-on-secondary': '#472A00',
+        'dark-secondary-container': '#EE9800',
+        'dark-on-secondary-container': '#2A1700',
+        'dark-tertiary': '#FFB3AC',
+        'dark-on-tertiary': '#591B18',
+        'dark-tertiary-container': '#964A44',
+        'dark-on-tertiary-container': '#FFD1CD',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101412',
+        'dark-on-background': '#E0E3DF',
+        'dark-surface': '#101412',
+        'dark-surface-dim': '#101412',
+        'dark-surface-bright': '#363A37',
+        'dark-surface-container-lowest': '#0B0F0D',
+        'dark-surface-container-low': '#181D1A',
+        'dark-surface-container': '#1C211E',
+        'dark-surface-container-high': '#262B28',
+        'dark-surface-container-highest': '#313633',
+        'dark-on-surface': '#E0E3DF',
+        'dark-surface-variant': '#3F4944',
+        'dark-on-surface-variant': '#BEC9C2',
+        'dark-outline': '#88938D',
+        'dark-outline-variant': '#3F4944',
+        'dark-inverse-surface': '#E0E3DF',
+        'dark-inverse-on-surface': '#2D312F',
+        'dark-inverse-primary': '#076C50',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Outfit"', 'sans-serif'],
+        'headline': ['"Outfit"', 'sans-serif'],
+        'body': ['"Hanken Grotesk"', 'sans-serif'],
+        'label': ['"Hanken Grotesk"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-lg': ['18px', { lineHeight: '22px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'mono-sm': ['13px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col bg-light-surface pb-24">
+    <!-- Shared App Header -->
+    <header class="sticky top-0 z-20 bg-light-primary text-light-on-primary px-page-margin py-3.5 flex items-center justify-between">
+      <div class="flex items-center gap-2.5">
+        <div class="w-9 h-9 rounded bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center">
+          <span class="font-headline text-headline-sm" data-design-text-token="headline-sm">P</span>
+        </div>
+        <div class="flex flex-col">
+          <span class="font-headline text-headline-sm text-light-on-primary leading-tight" data-design-text-token="headline-sm">Tiket Aktif</span>
+          <span class="font-body text-label-sm text-light-on-primary-container" data-design-text-token="label-sm">Gedung Parkir Sentra</span>
+        </div>
+      </div>
+      <div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-light-primary-container text-light-on-primary-container">
+        <span class="w-2 h-2 rounded-full bg-light-secondary-container"></span>
+        <span class="font-mono text-label-sm tabular-nums" data-design-text-token="label-sm">Live</span>
+      </div>
+    </header>
+
+    <main class="flex-1 px-page-margin pt-4 flex flex-col gap-gutter-lg">
+      <!-- Status Confirmation Pill -->
+      <div class="flex items-center justify-center">
+        <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-slot-available-bg text-on-slot-available-bg border border-slot-available/20">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">check_circle</span>
+          <span class="font-body text-label-md" data-design-text-token="label-md">Reservasi berhasil</span>
+        </span>
+      </div>
+
+      <!-- Boarding-Pass Style QR Ticket Card -->
+      <section class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant shadow-sm overflow-hidden">
+        <!-- Top QR Zone -->
+        <div class="p-6 flex flex-col items-center gap-3">
+          <div class="p-3 rounded-md bg-light-surface-container-low border border-light-outline-variant" aria-label="Kode QR Tiket Parkir">
+            <!-- Crisp Vector QR Pattern -->
+            <svg class="w-40 h-40 text-light-on-surface" viewBox="0 0 120 120" fill="currentColor" role="img" aria-label="QR Code Tiket Slot A2">
+              <rect x="8" y="8" width="32" height="32" rx="3" fill="none" stroke="currentColor" stroke-width="6"></rect>
+              <rect x="17" y="17" width="14" height="14" rx="1"></rect>
+              <rect x="80" y="8" width="32" height="32" rx="3" fill="none" stroke="currentColor" stroke-width="6"></rect>
+              <rect x="89" y="17" width="14" height="14" rx="1"></rect>
+              <rect x="8" y="80" width="32" height="32" rx="3" fill="none" stroke="currentColor" stroke-width="6"></rect>
+              <rect x="17" y="89" width="14" height="14" rx="1"></rect>
+              <rect x="48" y="10" width="8" height="8"></rect><rect x="64" y="10" width="8" height="8"></rect>
+              <rect x="48" y="26" width="8" height="16"></rect><rect x="64" y="26" width="8" height="8"></rect>
+              <rect x="10" y="48" width="16" height="8"></rect><rect x="34" y="48" width="8" height="8"></rect>
+              <rect x="48" y="48" width="24" height="8"></rect><rect x="80" y="48" width="16" height="8"></rect>
+              <rect x="104" y="48" width="8" height="16"></rect><rect x="10" y="64" width="8" height="8"></rect>
+              <rect x="26" y="64" width="16" height="8"></rect><rect x="56" y="64" width="16" height="8"></rect>
+              <rect x="80" y="64" width="8" height="16"></rect><rect x="96" y="72" width="16" height="8"></rect>
+              <rect x="48" y="80" width="8" height="16"></rect><rect x="64" y="80" width="8" height="8"></rect>
+              <rect x="80" y="88" width="16" height="8"></rect><rect x="104" y="88" width="8" height="24"></rect>
+              <rect x="48" y="104" width="24" height="8"></rect><rect x="80" y="104" width="16" height="8"></rect>
+            </svg>
+          </div>
+          <p class="font-body text-body-md text-light-on-surface-variant text-center" data-design-text-token="body-md">
+            Pindai kode QR ini di palang gerbang masuk
+          </p>
+        </div>
+
+        <!-- Perforation Divider -->
+        <div class="relative flex items-center">
+          <div class="w-4 h-8 rounded-r-full bg-light-surface border-y border-r border-light-outline-variant -ml-px"></div>
+          <div class="flex-1 border-t-2 border-dashed border-light-outline-variant mx-2"></div>
+          <div class="w-4 h-8 rounded-l-full bg-light-surface border-y border-l border-light-outline-variant -mr-px"></div>
+        </div>
+
+        <!-- Bottom Ticket Details -->
+        <div class="p-gutter-lg bg-light-surface-container-low flex flex-col gap-3">
+          <div class="flex items-center justify-between">
+            <div class="flex flex-col">
+              <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Lokasi Slot</span>
+              <span class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Slot A2 — Lantai 1</span>
+            </div>
+            <span class="font-mono text-mono-sm px-2.5 py-1 rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface tabular-nums" data-design-text-token="mono-sm">B 1234 XYZ</span>
+          </div>
+
+          <div class="rounded bg-slot-reserved-bg border border-slot-reserved/30 px-3.5 py-2.5 flex items-center justify-between">
+            <span class="inline-flex items-center gap-1.5 font-body text-label-md text-on-slot-reserved-bg" data-design-text-token="label-md">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">timer</span>
+              Sisa waktu tiba
+            </span>
+            <span class="font-mono text-mono-lg text-on-slot-reserved-bg tabular-nums" data-design-text-token="mono-lg">12:45</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Actions -->
+      <div class="flex flex-col gap-gutter-md">
+        <!-- COMPONENT: button-with-icon -->
+        <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="w-full inline-flex items-center justify-center gap-2 min-h-[48px] px-5 py-3 rounded bg-light-primary text-light-on-primary font-body text-label-lg hover:bg-light-primary-container active:scale-[0.98] transition-transform duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">navigation</span>
+          <span data-design-text-token="label-lg">Navigasi ke slot</span>
+        </button>
+
+        <!-- COMPONENT: button-secondary -->
+        <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="w-full inline-flex items-center justify-center gap-2 min-h-[48px] px-6 py-3 rounded bg-light-surface-container-lowest text-light-error border border-light-outline-variant font-body text-label-lg hover:bg-light-error-container/40 active:scale-[0.98] transition-transform duration-state-change ease-state-change">
+          <span data-design-text-token="label-lg">Batalkan reservasi</span>
+        </button>
+      </div>
+    </main>
+
+    <!-- Shared Mobile Bottom Navigation -->
+    <nav aria-label="Navigasi utama" class="fixed bottom-0 inset-x-0 z-30 bg-light-surface-container-lowest border-t border-light-outline-variant px-2 py-1.5 grid grid-cols-4 gap-1">
+      <a href="#beranda" class="min-h-[48px] flex flex-col items-center justify-center gap-0.5 rounded text-light-on-surface-variant hover:bg-light-surface-container-low">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">home</span>
+        <span class="font-body text-label-sm" data-design-text-token="label-sm">Beranda</span>
+      </a>
+      <a href="#peta" class="min-h-[48px] flex flex-col items-center justify-center gap-0.5 rounded text-light-on-surface-variant hover:bg-light-surface-container-low">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">grid_view</span>
+        <span class="font-body text-label-sm" data-design-text-token="label-sm">Peta</span>
+      </a>
+      <a href="#tiket" aria-current="page" class="min-h-[48px] flex flex-col items-center justify-center gap-0.5 rounded bg-light-surface-variant text-light-primary">
+        <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">qr_code_2</span>
+        <span class="font-body text-label-sm" data-design-text-token="label-sm">Tiket</span>
+      </a>
+      <a href="#akun" class="min-h-[48px] flex flex-col items-center justify-center gap-0.5 rounded text-light-on-surface-variant hover:bg-light-surface-container-low">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">person</span>
+        <span class="font-body text-label-sm" data-design-text-token="label-sm">Akun</span>
+      </a>
+    </nav>
+  </div>
+
+
+</body></html>

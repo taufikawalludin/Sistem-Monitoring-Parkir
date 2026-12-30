@@ -1,0 +1,6 @@
+{
+  "name": "SmartPark",
+  "description": "Aplikasi monitoring dan reservasi parkir real-time berbasis IoT untuk Gedung Parkir Sentra.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
